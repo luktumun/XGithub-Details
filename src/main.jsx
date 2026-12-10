@@ -75,6 +75,7 @@ function App() {
               </a>
               <span>@{profile.login}</span>
               {profile.bio && <p>{profile.bio}</p>}
+              {profile.location && <span>{profile.location}</span>}
               <div className="stats">
                 <span><strong>{profile.public_repos}</strong> repositories</span>
                 <span><strong>{profile.followers}</strong> followers</span>
