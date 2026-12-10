@@ -49,6 +49,7 @@ function App() {
 
         <form className="search-row" onSubmit={handleSearch}>
           <input
+            name="username"
             value={username}
             onChange={(event) => setUsername(event.target.value)}
             placeholder="e.g. torvalds, gaearon, octocat"
